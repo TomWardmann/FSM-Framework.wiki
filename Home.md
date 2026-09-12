@@ -10,7 +10,7 @@ Through a few twists and turns, it turned out that this can also be a practical 
 
 ---
 
-**1. Mandarin Chinese (Chinesisch)**
+**Mandarin Chinese **
 
 欢迎来到分形系统模型 (FSM) Wiki。
 
@@ -22,7 +22,7 @@ Through a few twists and turns, it turned out that this can also be a practical 
 
 ---
 
-**2. Hindi (Hindi)**
+**Hindi **
 
 फ्रैक्टल सिस्टम मॉडल (FSM) विकी में आपका स्वागत है।
 
@@ -34,7 +34,7 @@ Through a few twists and turns, it turned out that this can also be a practical 
 
 ---
 
-**3. Spanish (Spanisch)**
+**Spanish **
 
 Bienvenido a la Wiki del Fractal System Model (FSM).
 
@@ -46,7 +46,7 @@ Dando algunos rodeos, resultó que esto también puede ser un enfoque práctico 
 
 ---
 
-**4. French (Französisch)**
+**French **
 
 Bienvenue sur le Wiki du Fractal System Model (FSM).
 
@@ -58,7 +58,7 @@ Par des chemins détournés, il s'est avéré que cela peut aussi être une appr
 
 ---
 
-**5. Standard Arabic (Arabisch)**
+**Standard Arabic **
 
 مرحبًا بك في ويكيات نموذج النظام الكسري (FSM).
 
@@ -67,3 +67,22 @@ Par des chemins détournés, il s'est avéré que cela peut aussi être une appr
 في النهاية، يُعد FSM — حتى لو لم يكن ذلك مقصودًا في الأصل — طريقة تفكير مختلفة. هذا لا يأتي من العدم: ففي جوهره، ليس FSM سوى وسيلة لإظهار هياكل وديناميكيات المنطق العلاقي الضمني.
 
 وعن طريق طرق ملتوية، تبين أن هذا يمكن أن يكون أيضًا نهجًا عمليًا للذكاء الاصطناعي ونماذج اللغات الكبيرة (LLMs).
+
+**German **
+
+Willkommen im Wiki des Fractal System Models (FSM)
+
+Hallo, ich bin Tom. Wenn du hier gelandet bist, fragst du dich wahrscheinlich, womit du es beim FSM-Framework genau zu tun hast.
+
+Letztendlich ist das FSM – auch wenn das ursprünglich gar nicht so beabsichtigt war – eine andere Form des Denkens. Das kommt nicht einfach aus dem Nichts: Das FSM macht im Kern die Strukturen und Dynamiken einer zugrundeliegenden relationalen Logik sichtbar.
+
+Über Umwege hat sich gezeigt, dass dieser Ansatz nicht nur theoretisch funktioniert, sondern auch eine hochgradig praktische Steuerungs- und Orientierungsarchitektur für Künstliche Intelligenz (KI) und Large Language Models (LLM) bietet.
+
+
+Quick Navigation / Schnelleinstieg - under construction
+
+    Getting Started & Architecture: Learn how the relational logic is structured and deployed on LLM substrates.
+
+    Research & Publications: Access the foundational papers hosted on Zenodo and BASE index.
+
+    Community & Discussion: Join the debate on relational AI safety, system dynamics, and non-linear governance.
